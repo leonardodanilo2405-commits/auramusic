@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b1d">
+  <meta name="description" content="AURA MUSIC: tu música, tu estilo. Reproductor de música para Android.">
+  <title>AURA MUSIC — Your music, your aura</title>
+  <link rel="icon" type="image/png" href="assets/aura-logo.png">
+  <style>
+    :root{color-scheme:dark;--bg:#0d0916;--panel:#191126;--purple:#b987ff;--pink:#f0b8ff;--muted:#c7b9d8}
+    *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:radial-gradient(ellipse at 50% 0%,#382052 0%,#160e25 42%,var(--bg) 78%);color:#fff;min-height:100vh}
+    a{color:inherit}.wrap{width:min(1080px,92%);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0}.brand{font-weight:900;letter-spacing:.18em;color:#e5caff}.nav a{text-decoration:none;color:var(--muted);font-size:.92rem}
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:65px 0 80px}.eyebrow{color:var(--pink);letter-spacing:.22em;text-transform:uppercase;font-size:.75rem;font-weight:700}
+    h1{font-size:clamp(3rem,8vw,6.2rem);line-height:.92;letter-spacing:-.07em;margin:18px 0} h1 span{color:var(--purple);text-shadow:0 0 35px #a45dff66}
+    .sub{color:var(--muted);font-size:1.1rem;line-height:1.7;max-width:540px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;text-decoration:none;padding:14px 22px;border-radius:999px;font-weight:800;background:linear-gradient(120deg,#a66aff,#e0a8ff);color:#190d28;box-shadow:0 8px 35px #a66aff44}.btn.secondary{background:#ffffff0c;border:1px solid #ffffff26;color:#fff;box-shadow:none}
+    .art{display:flex;justify-content:center;position:relative}.art img{width:min(360px,82vw);aspect-ratio:1;object-fit:cover;border-radius:30%;box-shadow:0 25px 90px #9c5cff55;border:1px solid #ffffff30}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:15px 0 75px}.feature{background:#ffffff09;border:1px solid #ffffff16;border-radius:22px;padding:23px}.feature b{display:block;margin:10px 0}.feature p{color:var(--muted);line-height:1.6;margin:0;font-size:.95rem}
+    .icon{font-size:1.5rem}.notice{border:1px solid #d4aaff44;background:#b987ff12;padding:18px;border-radius:18px;color:#e6d7f6;line-height:1.6;margin-bottom:70px}.foot{border-top:1px solid #ffffff18;padding:25px 0 40px;color:#a99ab9;font-size:.85rem;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:720px){.hero{grid-template-columns:1fr;text-align:center;padding:45px 0 55px}.sub{margin:auto}.actions{justify-content:center}.art{grid-row:1}.art img{width:230px}.features{grid-template-columns:1fr}.nav{padding:18px 0}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <div class="brand">AURA MUSIC ✦</div>
+    <a href="#about">DESCUBRIR</a>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Your music. Your aura.</div>
+        <h1>Feel the<br><span>sound.</span></h1>
+        <p class="sub">Tu música, tu estilo. Conoce AURA MUSIC, un reproductor para disfrutar tus canciones y darle tu propio ambiente a cada escucha.</p>
+        <div class="actions">
+          <!-- Reemplaza este enlace con la dirección de tu lanzamiento en GitHub Releases -->
+          <a class="btn" href="https://github.com/USUARIO/aura-music/releases/latest">Descargar para Android ↗</a>
+          <a class="btn secondary" href="#about">Conocer la app</a>
+        </div>
+      </div>
+      <div class="art"><img src="assets/aura-logo.png" alt="Logo de AURA MUSIC"></div>
+    </section>
+    <section id="about" class="features">
+      <article class="feature"><div class="icon">♫</div><b>Tu música contigo</b><p>Una experiencia pensada para escuchar tu colección musical desde Android.</p></article>
+      <article class="feature"><div class="icon">✧</div><b>Tu propio estilo</b><p>Una identidad visual aesthetic, con una vibra moderna y tonos morados.</p></article>
+      <article class="feature"><div class="icon">☾</div><b>Hecha para disfrutar</b><p>Una interfaz enfocada en que tu música sea la protagonista.</p></article>
+    </section>
+    <aside class="notice"><strong>Próximamente:</strong> novedades, nuevas versiones y más detalles de AURA MUSIC. Descarga únicamente versiones publicadas desde el enlace oficial.</aside>
+  </main>
+  <footer class="wrap foot"><span>© <span id="year"></span> AURA MUSIC</span><span>Hecho con ♡ para amantes de la música.</span></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
